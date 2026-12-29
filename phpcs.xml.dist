@@ -5,7 +5,9 @@
 
 	<exclude-pattern type="relative">^vendor/*</exclude-pattern>
 
-	<rule ref="PronamicWP">
+	<config name="testVersion" value="8.1-"/>
+
+	<rule ref="SolveBeamWP">
 
 	</rule>
 </ruleset>
